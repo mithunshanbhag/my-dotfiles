@@ -1,0 +1,2 @@
+oh-my-posh init pwsh --config https://github.com/JanDeDobbeleer/oh-my-posh/blob/main/themes/agnoster.omp.json | Invoke-Expression
+Set-PSReadlineOption -EditMode Windows # <-- This line is only needed for linux distros and WSL. Remove on Windows OS
